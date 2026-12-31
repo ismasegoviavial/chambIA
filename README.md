@@ -22,8 +22,14 @@ Nació de una búsqueda laboral real en Chile, después de revisar decenas de av
 ## Instalación
 
 ### En Claude (claude.ai o la app de escritorio)
-1. Descarga este repositorio como `.zip` (botón **Code → Download ZIP**).
-2. En Claude, abre la configuración de **Skills** y sube la carpeta o el `.zip`. La disponibilidad depende de tu plan y de la configuración de tu organización.
+Funciona desde el **plan gratuito** de Claude.
+
+1. Activa **Code execution and file creation** en **Settings → Capabilities** (en algunas versiones aparece como "Create and edit files"). Las skills lo necesitan.
+2. Descarga este repositorio como `.zip` (botón **Code → Download ZIP**).
+3. En Claude, ve a **Customize → Skills**, haz clic en **+**, luego en **Create skill** y elige **Upload a skill**. Sube el `.zip`.
+4. Activa ChambIA en tu lista de skills.
+
+En planes de empresa (Team o Enterprise), el administrador tiene que habilitar las skills para la organización.
 
 ### En Claude Code
 ```bash
@@ -52,7 +58,7 @@ chambia/
 
 ## Requisitos
 - Para generar PDFs: Google Chrome o Chromium (y opcionalmente `poppler-utils` para verificar las páginas).
-- Para buscar en LinkedIn: un navegador que Claude pueda controlar, con tu sesión iniciada.
+- Para buscar en LinkedIn: un navegador que Claude pueda controlar (la app de escritorio de Claude o la extensión Claude in Chrome), con tu sesión iniciada. Sin eso, igual puedes pegar el texto de cada aviso.
 
 ## Limitaciones
 - Las referencias de renta y la conversión líquido ↔ bruto son aproximadas y pensadas para Chile. Verifica con tu liquidación.
