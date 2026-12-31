@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>CV {{NOMBRE}}</title>
+<!-- Fuente: Source Sans 3 (Google Fonts). Si no está instalada, Chrome usa una sans-serif de respaldo. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@300;400;500;600&display=swap">
+<style>
+@page { size: A4; margin: 12mm 15mm 9mm 15mm; }
+* { box-sizing: border-box; }
+body { font-family: "Source Sans 3", sans-serif; font-weight: 400; font-size: 9.5pt; line-height: 1.3; color: #2a2a2a; margin: 0; }
+.accent { color: #2e3192; }
+h1 { font-weight: 300; font-size: 25pt; margin: 0; line-height: 1.05; color: #2e3192; letter-spacing: 0.2px; }
+h1 .sc { font-variant: small-caps; }
+.headline { font-size: 11.5pt; color: #2e3192; margin: 2px 0 3px; font-weight: 500; }
+.contact { font-size: 9.3pt; color: #444; }
+.contact a { color: #2e3192; text-decoration: none; }
+.summary { margin: 7px 0 2px; }
+h2 { font-variant: small-caps; font-weight: 400; font-size: 13pt; color: #2e3192; margin: 10px 0 5px; padding-bottom: 1px; border-bottom: 1px solid #2e3192; letter-spacing: 0.3px; }
+.entry { display: grid; grid-template-columns: 30mm 1fr; column-gap: 9px; margin-bottom: 6px; }
+.date { text-align: right; color: #333; font-size: 9.2pt; padding-top: 1px; white-space: nowrap; }
+.body { border-left: 1.5px solid #2e3192; padding-left: 8px; }
+.title { font-weight: 600; }
+.org { font-variant: small-caps; font-weight: 400; color: #2e3192; letter-spacing: 0.2px; }
+.desc { color: #444; font-style: italic; margin: 1px 0 1px; }
+ul { margin: 2px 0 2px; padding-left: 13px; }
+li { margin: 1px 0; }
+li::marker { color: #2e3192; }
+.tags { margin-top: 3px; }
+.tag { display: inline-block; border: 0.8px solid #9a9ab8; border-radius: 3px; padding: 0 5px; font-size: 8.4pt; color: #444; margin: 0 2px 2px 0; }
+.row { display: grid; grid-template-columns: 30mm 1fr; column-gap: 9px; margin-bottom: 3px; }
+.row .k { text-align: right; font-weight: 600; color: #333; }
+.row .v { border-left: 1.5px solid #2e3192; padding-left: 8px; }
+.summary, .desc, li, .row .v { text-align: justify; }
+</style>
+</head>
+<body>
+<!-- PLANTILLA DE EJEMPLO. Todos los datos son ficticios. Reemplázalos con los del perfil del usuario. -->
+<h1>Camila <span class="sc">Rojas Pérez</span></h1>
+<div class="headline">Planificación · Control de Gestión · Automatización · Ingeniera Civil Industrial</div>
+<div class="contact">Santiago, Chile · +56 9 0000 0000 · <a href="mailto:camila.ejemplo@correo.com">camila.ejemplo@correo.com</a> · <a href="https://www.linkedin.com/in/ejemplo">linkedin.com/in/ejemplo</a></div>
+
+<p class="summary">Ingeniera civil industrial con 5 años en planificación y control de gestión en retail. Construyo proyecciones e indicadores, detecto desviaciones y lidero planes de acción con las áreas comerciales y operativas. Automatizo reportes con SQL y Python para que el equipo dedique su tiempo al análisis.</p>
+
+<h2>Experiencia profesional</h2>
+
+<div class="entry">
+  <div class="date">Ene 2023 – Presente</div>
+  <div class="body">
+    <div><span class="title">Analista Senior de Planificación</span> – <span class="org">Empresa Ejemplo S.A.</span></div>
+    <div class="desc">Planificación de la red de distribución, con un equipo de 3 personas a cargo.</div>
+    <ul>
+      <li>Automaticé el forecast semanal con Python: el proceso pasó a hacerse 5 veces más rápido y la precisión mejoró en 20%.</li>
+      <li>Diseñé un tablero de nivel de servicio que ayudó a subir el cumplimiento de entregas en 4 puntos porcentuales.</li>
+    </ul>
+    <div class="tags"><span class="tag">Forecast</span> <span class="tag">KPIs</span> <span class="tag">Python</span></div>
+  </div>
+</div>
+
+<div class="entry">
+  <div class="date">Mar 2021 – Dic 2022</div>
+  <div class="body">
+    <div><span class="title">Analista de Control de Gestión</span> – <span class="org">Otra Empresa Ltda.</span></div>
+    <ul>
+      <li>Preparé los reportes mensuales del comité de gerencia y participé en los cierres mensuales.</li>
+    </ul>
+  </div>
+</div>
+
+<h2>Formación académica</h2>
+<div class="row"><div class="k">2014 – 2020</div><div class="v"><span class="title">Ingeniería Civil Industrial</span> – <span class="org">Universidad Ejemplo</span></div></div>
+
+<h2>Habilidades</h2>
+<div class="row"><div class="k">Gestión</div><div class="v">Planificación, control de gestión, KPIs, análisis de desviaciones</div></div>
+<div class="row"><div class="k">Herramientas</div><div class="v">Excel avanzado (Power Query), Power BI, SQL, Python</div></div>
+<div class="row"><div class="k">Idiomas</div><div class="v">Español nativo · Inglés intermedio</div></div>
+
+</body>
+</html>

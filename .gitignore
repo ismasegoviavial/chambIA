@@ -1,0 +1,5 @@
+perfil.md
+*.pdf
+cv_*.html
+!templates/cv_plantilla.html
+.DS_Store
